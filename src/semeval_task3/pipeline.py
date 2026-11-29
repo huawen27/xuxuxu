@@ -172,6 +172,9 @@ class InductionSelector:
                 if method == 'silhouette':
                     choices.append({'threshold':None,'mode':'silhouette','overlap':o,
                                     'weights':w,'method':'silhouette','min_clusters':min_clusters})
+                elif method == 'stability':
+                    choices.append({'threshold':None,'mode':'stability','overlap':o,
+                                    'weights':w,'method':'stability','min_clusters':min_clusters})
                 else:
                     choices += [{**base,'overlap':o,'weights':w,'method':method,
                                  'min_clusters':min_clusters} for base in bases]

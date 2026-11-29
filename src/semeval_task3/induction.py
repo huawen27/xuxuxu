@@ -1,4 +1,5 @@
 """Word-local induction and calibrated similarity fusion."""
+from collections import Counter
 import numpy as np
 
 
@@ -28,6 +29,44 @@ def cosine(values):
     values = np.asarray(values,dtype=float)
     values = values / np.maximum(np.linalg.norm(values,axis=1,keepdims=True),1e-12)
     return np.clip(values@values.T,-1,1)
+
+
+def _stability_groups(similarity, max_k=12, samples=6, seed=42):
+    """Choose k by bootstrap agreement between clusterings on subsamples."""
+    from sklearn.metrics import adjusted_rand_score
+    n = len(similarity)
+    if n < 4:
+        return [list(range(n))]
+    rng = np.random.RandomState(seed)
+    best = (-np.inf, None)
+    for k in range(2, min(max_k, n - 1) + 1):
+        full = cluster(similarity, None, method='kclusters', k=k)
+        sizes = Counter(label[0] for label in full)
+        if min(sizes.values()) < 2:
+            continue
+        runs = []
+        for _ in range(samples):
+            pick = np.sort(rng.choice(n, size=max(3, int(round(.8 * n))), replace=False))
+            labels = cluster(similarity[np.ix_(pick, pick)], None, method='kclusters', k=k)
+            runs.append((pick, np.array([label[0] for label in labels])))
+        scores = []
+        for i in range(len(runs)):
+            for j in range(i + 1, len(runs)):
+                common = np.intersect1d(runs[i][0], runs[j][0])
+                if len(common) < 2:
+                    continue
+                left = runs[i][1][np.searchsorted(runs[i][0], common)]
+                right = runs[j][1][np.searchsorted(runs[j][0], common)]
+                scores.append(adjusted_rand_score(left, right))
+        stability = float(np.mean(scores)) if scores else 0.
+        stability -= 0.002 * k
+        if stability > best[0]:
+            best = (stability, k)
+    if best[1] is None:
+        return [list(range(n))]
+    labels = cluster(similarity, None, method='kclusters', k=best[1])
+    values = sorted({label[0] for label in labels})
+    return [[index for index, label in enumerate(labels) if label[0] == value] for value in values]
 
 
 def _silhouette_groups(similarity, max_k=15):
@@ -62,7 +101,9 @@ def cluster(similarity,threshold,method='average',overlap=None,k=None,min_cluste
         raise ValueError('Expected finite symmetric similarity matrix')
     n = len(s)
     if n == 0: return []
-    if method == 'kclusters':
+    if method == 'stability':
+        groups = _stability_groups(s)
+    elif method == 'kclusters':
         if k is None or n == 1:
             groups = [list(range(n))] if n else []
         else:

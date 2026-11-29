@@ -136,6 +136,10 @@ def run_final(log):
                '--output', RESULTS / 'final_submission', '--validate']
     if PARAMS.get('objective'):
         command += ['--objective', PARAMS['objective']]
+    if PARAMS.get('kclusters_only'):
+        config['induction']['thresholds'] = []
+        config['induction']['quantile_thresholds'] = []
+        config['induction']['methods'] = []
     if PARAMS.get('pair_pretrained'):
         config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
@@ -145,6 +149,30 @@ def run_final(log):
     if PARAMS.get('weight_1b') is not None:
         command += ['--weight-1b', str(PARAMS['weight_1b'])]
     run_command(command, log)
+
+
+def run_instruct(log):
+    run_command([sys.executable, '-m', 'pip', 'install', '-q',
+                 'bitsandbytes>=0.43', 'accelerate>=0.33'], log)
+    run_command([sys.executable, '-X', 'utf8', 'scripts/instruct_s2.py',
+                 '--model', PARAMS['model'], '--data', PROJECT / 'dev' / 'SV',
+                 '--output', RESULTS / 'instruct_sv_eval.json',
+                 '--scores', RESULTS / 'instruct_scores.jsonl',
+                 '--max-length', PARAMS['max_length'],
+                 '--batch-size', PARAMS['batch_size'],
+                 '--prompt-style', PARAMS['prompt_style']], log)
+
+
+def run_ensemble_s2(log):
+    run_command([sys.executable, '-m', 'pip', 'install', '-q',
+                 'bitsandbytes>=0.43', 'accelerate>=0.33'], log)
+    run_command([sys.executable, '-X', 'utf8', 'scripts/export_ensemble_s2.py',
+                 '--data', PROJECT / 'dev' / 'SV',
+                 '--output', RESULTS / 'ensemble_submission',
+                 '--instruct-model', PARAMS['model'],
+                 '--synthetic-model', PROJECT / 'models' / 'synthetic_pair_large',
+                 '--weight-instruct', PARAMS['weight_instruct'],
+                 '--gold', PROJECT / 'dev', '--validate'], log)
 
 
 def run_s1(log):
@@ -159,6 +187,10 @@ def run_s1(log):
                   selected_experiments=[PARAMS['experiment_id']])
     if PARAMS.get('objective'):
         config['induction']['objective'] = PARAMS['objective']
+    if PARAMS.get('kclusters_only'):
+        config['induction']['thresholds'] = []
+        config['induction']['quantile_thresholds'] = []
+        config['induction']['methods'] = []
     if PARAMS.get('pair_pretrained'):
         config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
@@ -205,6 +237,10 @@ def main():
                 run_syn_export(log)
             elif PARAMS['task'] == 'final':
                 run_final(log)
+            elif PARAMS['task'] == 'instruct-s2':
+                run_instruct(log)
+            elif PARAMS['task'] == 'ensemble-s2':
+                run_ensemble_s2(log)
             else:
                 run_s1(log)
             (RESULTS / 'SUCCESS').write_text('ok', encoding='utf-8')
@@ -226,7 +262,7 @@ if __name__ == '__main__':
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--name', required=True)
-    parser.add_argument('--task', choices=['s1', 's2', 's2-audit', 's2-model', 'syn-pair', 'syn-eval', 'syn-export', 'final'], required=True)
+    parser.add_argument('--task', choices=['s1', 's2', 's2-audit', 's2-model', 'syn-pair', 'syn-eval', 'syn-export', 'final', 'instruct-s2', 'ensemble-s2'], required=True)
     parser.add_argument('--experiment-id', default='S1-01')
     parser.add_argument('--arm', default='B', choices=['A', 'B', 'C', 'D'])
     parser.add_argument('--candidate', default='xlm-roberta-large')
@@ -243,15 +279,34 @@ def main():
     parser.add_argument('--min-clusters', type=int, default=None)
     parser.add_argument('--split-singletons', action='store_true')
     parser.add_argument('--pair-pretrained', default=None)
+    parser.add_argument('--kclusters-only', action='store_true')
+    parser.add_argument('--weight-instruct', type=float, default=0.7)
+    parser.add_argument('--prompt-style', default='direct',
+                        choices=['direct', 'definition_first', 'minimal'])
+    parser.add_argument('--s2-mode', default=None, choices=['synthetic', 'ensemble'])
+    parser.add_argument('--instruct-model', default='Qwen/Qwen2.5-7B-Instruct')
+    parser.add_argument('--max-length', type=int, default=512)
+    parser.add_argument('--batch-size', type=int, default=8)
     parser.add_argument('--no-smoke', action='store_true')
     args = parser.parse_args()
 
     name = args.name.lower()
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,40}', name):
         raise SystemExit('Kernel name must be lowercase letters, digits or hyphens')
-    if args.task == 'final':
+    if args.task == 'ensemble-s2':
+        params = dict(task='ensemble-s2', model=args.model,
+                      weight_instruct=args.weight_instruct)
+        experiment = 'ensemble-s2'
+    elif args.task == 'instruct-s2':
+        params = dict(task='instruct-s2', model=args.model,
+                      max_length=args.max_length, batch_size=args.batch_size,
+                      prompt_style=args.prompt_style)
+        experiment = 'instruct-s2'
+    elif args.task == 'final':
         params = dict(task='final', experiment_id=args.experiment_id,
-                      objective=args.objective, weight_1b=args.weight_1b)
+                      objective=args.objective, weight_1b=args.weight_1b,
+                      s2_mode=args.s2_mode, instruct_model=args.instruct_model,
+                      weight_instruct=args.weight_instruct)
         experiment = 'final-' + args.experiment_id
     elif args.task == 'syn-export':
         params = dict(task='syn-export', model=args.model)
@@ -283,7 +338,7 @@ def main():
         params = dict(task='s1', experiment_id=args.experiment_id, seed=args.seed,
                       smoke=not args.no_smoke, objective=args.objective, weight_1b=args.weight_1b,
                       min_clusters=args.min_clusters, split_singletons=args.split_singletons,
-                      pair_pretrained=args.pair_pretrained)
+                      pair_pretrained=args.pair_pretrained, kclusters_only=args.kclusters_only)
         experiment = args.experiment_id
 
     directory = BUILD / name
