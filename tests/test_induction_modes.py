@@ -39,6 +39,13 @@ class InductionModeTests(unittest.TestCase):
         self.assertEqual(len(merged), 1)
         self.assertEqual(len(forced), 2)
 
+    def test_stability_recovers_three_blocks(self):
+        from semeval_task3.induction import _stability_groups
+        matrix = np.full((9, 9), 0.05)
+        for start in (0, 3, 6):
+            matrix[start:start + 3, start:start + 3] = 0.9
+        self.assertEqual(len(_stability_groups(matrix)), 3)
+
     def test_kclusters_controls_cluster_count(self):
         from semeval_task3.induction import cluster
         matrix = np.full((9, 9), 0.05)
