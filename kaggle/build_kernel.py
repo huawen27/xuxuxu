@@ -158,6 +158,18 @@ def run_instruct(log):
                  '--batch-size', PARAMS['batch_size']], log)
 
 
+def run_ensemble_s2(log):
+    run_command([sys.executable, '-m', 'pip', 'install', '-q',
+                 'bitsandbytes>=0.43', 'accelerate>=0.33'], log)
+    run_command([sys.executable, '-X', 'utf8', 'scripts/export_ensemble_s2.py',
+                 '--data', PROJECT / 'dev' / 'SV',
+                 '--output', RESULTS / 'ensemble_submission',
+                 '--instruct-model', PARAMS['model'],
+                 '--synthetic-model', PROJECT / 'models' / 'synthetic_pair_large',
+                 '--weight-instruct', PARAMS['weight_instruct'],
+                 '--gold', PROJECT / 'dev', '--validate'], log)
+
+
 def run_s1(log):
     sys.path.insert(0, str(PROJECT / 'src'))
     from semeval_task3.pipeline import run_experiment, smoke
@@ -218,6 +230,8 @@ def main():
                 run_final(log)
             elif PARAMS['task'] == 'instruct-s2':
                 run_instruct(log)
+            elif PARAMS['task'] == 'ensemble-s2':
+                run_ensemble_s2(log)
             else:
                 run_s1(log)
             (RESULTS / 'SUCCESS').write_text('ok', encoding='utf-8')
@@ -239,7 +253,7 @@ if __name__ == '__main__':
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--name', required=True)
-    parser.add_argument('--task', choices=['s1', 's2', 's2-audit', 's2-model', 'syn-pair', 'syn-eval', 'syn-export', 'final', 'instruct-s2'], required=True)
+    parser.add_argument('--task', choices=['s1', 's2', 's2-audit', 's2-model', 'syn-pair', 'syn-eval', 'syn-export', 'final', 'instruct-s2', 'ensemble-s2'], required=True)
     parser.add_argument('--experiment-id', default='S1-01')
     parser.add_argument('--arm', default='B', choices=['A', 'B', 'C', 'D'])
     parser.add_argument('--candidate', default='xlm-roberta-large')
@@ -256,6 +270,7 @@ def main():
     parser.add_argument('--min-clusters', type=int, default=None)
     parser.add_argument('--split-singletons', action='store_true')
     parser.add_argument('--pair-pretrained', default=None)
+    parser.add_argument('--weight-instruct', type=float, default=0.7)
     parser.add_argument('--max-length', type=int, default=512)
     parser.add_argument('--batch-size', type=int, default=8)
     parser.add_argument('--no-smoke', action='store_true')
@@ -264,7 +279,11 @@ def main():
     name = args.name.lower()
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,40}', name):
         raise SystemExit('Kernel name must be lowercase letters, digits or hyphens')
-    if args.task == 'instruct-s2':
+    if args.task == 'ensemble-s2':
+        params = dict(task='ensemble-s2', model=args.model,
+                      weight_instruct=args.weight_instruct)
+        experiment = 'ensemble-s2'
+    elif args.task == 'instruct-s2':
         params = dict(task='instruct-s2', model=args.model,
                       max_length=args.max_length, batch_size=args.batch_size)
         experiment = 'instruct-s2'
