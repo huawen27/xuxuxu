@@ -2,6 +2,27 @@
 
 本文件记录在尝试 instruct 方案之前的最佳瑞典语配置、结果与复现方式。instruct 实验使用独立分支和新实验 ID，不覆盖本快照。
 
+## 0. 2026-11-29 晚间更新（instruct）
+
+在 instruct 分支上尝试了零样本 instruct 模型打分：
+
+| S2 方案 | 官方 dev macro-F1 |
+|---|---:|
+| 合成 large 零样本 | 0.4850 |
+| Qwen2.5-3B-Instruct 零样本 | 0.4931 |
+| Qwen2.5-7B-Instruct 零样本 | 0.5198 |
+| **7B instruct + 合成 large（0.7/0.3，每词 30% 分位）** | **0.5294** |
+
+7B 与合成的权重在每个外层折的训练词上独立选出 0.7，属于诚实估计。用该集成 S2 与 S1-02-k 的 S1 预测组成新提交：
+
+| 指标 | 结果 |
+|---|---:|
+| 1a BCubed | 0.8021 |
+| 1b Spearman | 0.6682 |
+| S2 macro-F1 | **0.5294** |
+
+新提交：`结果分析/2026_11_29/final-ensemble/SV_submission.zip`；本地备份：`backups/2026-11-29-instruct/`。instruct 代码在 `instruct-experiments` 分支；pre-instruct 快照仍由标签 `best-pre-instruct-2026-11-29-r1` 和 `backups/2026-11-29-pre-instruct/` 保留。
+
 ## 1. 结果（10 个 dev 词，官方口径）
 
 | 指标 | 数值 |
