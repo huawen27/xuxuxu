@@ -1,0 +1,297 @@
+{
+  "format": 1,
+  "base_archive": "dist/semeval_task3_sv_lora_models_v2.zip",
+  "base_archive_sha256": "771d9646bbbd8ba99074994641c7b6bbf2f7ee51d246b81eb2673c26d1de9a42",
+  "base_source_hash": "b46367ba16aaada22f03ad20eb59ea7060e9ee95b7d95507bfb4af2deeb473ae",
+  "files": {
+    "src/semeval_task3/encoding.py": {
+      "base_sha256": "f72594620a2fce424657c93342319da82b9e0336e212340ab66567c774f05060",
+      "result_sha256": "4cd0e0f60d0c02f602300956172e291124b9126acdb05ba7612430f5554fa6c2",
+      "changes": [
+        {
+          "start": 39,
+          "old": [
+            "def pair_inputs(row,second,tokenizer,max_length=256,definition_limit=96):\n"
+          ],
+          "new": [
+            "def mask_target(row, mask_token):\n",
+            "    \"\"\"Replace the annotated occurrence in a copy; offsets stay character based.\"\"\"\n",
+            "    text, start, end = row['text'], int(row['start']), int(row['end'])\n",
+            "    if not mask_token or not 0 <= start < end <= len(text):\n",
+            "        raise ValueError('Mask token and valid target span are required')\n",
+            "    return {**row, 'text': text[:start]+mask_token+text[end:],\n",
+            "            'start': start, 'end': start+len(mask_token)}\n",
+            "\n",
+            "\n",
+            "def pair_inputs(row,second,tokenizer,max_length=256,definition_limit=96,definition_first=False):\n"
+          ]
+        },
+        {
+          "start": 54,
+          "old": [],
+          "new": [
+            "    if definition_first and isinstance(second, str):\n",
+            "        first, other = other, first\n",
+            "        first_text, second_text = second_text, first_text\n"
+          ]
+        },
+        {
+          "start": 60,
+          "old": [],
+          "new": [
+            "        first_encoding.truncate(len(first))\n"
+          ]
+        }
+      ]
+    },
+    "src/semeval_task3/splits.py": {
+      "base_sha256": "9925fc720dff385bfe9359e4ea05c953b13bfa709f9c9131cc078754f051f83a",
+      "result_sha256": "002075ead436c02b3a944a9661ace86e545f4c57a14f391519e5f5f8d4ddf9cb",
+      "changes": [
+        {
+          "start": 2,
+          "old": [
+            "from collections import Counter\n"
+          ],
+          "new": [
+            "from collections import Counter, defaultdict\n"
+          ]
+        },
+        {
+          "start": 4,
+          "old": [],
+          "new": [
+            "\n",
+            "\n",
+            "def stratified_sample_folds(rows, n=5, seed=42):\n",
+            "    \"\"\"Closed-vocabulary diagnostic: stratify usages by (word, label2).\"\"\"\n",
+            "    from sklearn.model_selection import StratifiedKFold\n",
+            "    if n < 2 or not rows:\n",
+            "        raise ValueError('At least two folds and nonempty labeled rows are required')\n",
+            "    if len(set(map(key, rows))) != len(rows):\n",
+            "        raise ValueError('Duplicate usage keys in sample folds')\n",
+            "    if any(type(r.get('label2')) is not int or r['label2'] not in (0, 1) for r in rows):\n",
+            "        raise ValueError('Sample stratification requires binary label2')\n",
+            "    buckets = Counter((r['word'], r['label2']) for r in rows)\n",
+            "    small = {str(k): count for k, count in buckets.items() if count < n}\n",
+            "    if small:\n",
+            "        raise ValueError(f'Word-label bucket smaller than {n} folds: {small}')\n",
+            "    codes = {bucket: i for i, bucket in enumerate(sorted(buckets))}\n",
+            "    strata = [codes[(r['word'], r['label2'])] for r in rows]\n",
+            "    splitter = StratifiedKFold(n_splits=n, shuffle=True, random_state=seed)\n",
+            "    assignments = [None]*len(rows)\n",
+            "    for i, (_, valid) in enumerate(splitter.split(range(len(rows)), strata)):\n",
+            "        for index in valid:\n",
+            "            assignments[index] = i\n",
+            "    # The same model input may have different sentence IDs. Co-locate these by\n",
+            "    # swapping singleton contexts from the same bucket; exact bucket sizes stay\n",
+            "    # unchanged. Reject unsatisfiable repairs instead of silently leaking text.\n",
+            "    contexts = defaultdict(list)\n",
+            "    for index, row in enumerate(rows):\n",
+            "        signature = ((row['word'], row['text'], row['start'], row['end'])\n",
+            "                     if all(k in row for k in ('text', 'start', 'end')) else key(row))\n",
+            "        contexts[signature].append(index)\n",
+            "    duplicates = sorted((g for g in contexts.values() if len(g) > 1), key=lambda g: (-len(g), g[0]))\n",
+            "    protected = {i for group in duplicates for i in group}\n",
+            "    for group in duplicates:\n",
+            "        if len({assignments[i] for i in group}) == 1:\n",
+            "            continue\n",
+            "        for anchor in sorted(range(n), key=lambda f: (-sum(assignments[i] == f for i in group), f)):\n",
+            "            moving = [i for i in group if assignments[i] != anchor]\n",
+            "            available = defaultdict(list)\n",
+            "            for i, bucket in enumerate(strata):\n",
+            "                if assignments[i] == anchor and i not in protected:\n",
+            "                    available[bucket].append(i)\n",
+            "            needed = Counter(strata[i] for i in moving)\n",
+            "            if any(len(available[bucket]) < count for bucket, count in needed.items()):\n",
+            "                continue\n",
+            "            for i in moving:\n",
+            "                partner = available[strata[i]].pop()\n",
+            "                assignments[partner], assignments[i] = assignments[i], anchor\n",
+            "            break\n",
+            "        else:\n",
+            "            raise ValueError('Cannot co-locate duplicate contexts while preserving word-label bucket sizes; '\n",
+            "                             'reduce folds or use word-grouped validation')\n",
+            "    return [dict(id=i, unit='sample', train=[j for j, f in enumerate(assignments) if f != i],\n",
+            "                 valid=[j for j, f in enumerate(assignments) if f == i]) for i in range(n)]\n",
+            "\n",
+            "\n",
+            "def fold_datasets(dataset, fold):\n",
+            "    \"\"\"Resolve word folds or sample indices relative to this dataset only.\"\"\"\n",
+            "    if fold.get('unit', 'word') == 'word':\n",
+            "        return dataset.select(fold['train']), dataset.select(fold['valid'])\n",
+            "    if fold['unit'] != 'sample':\n",
+            "        raise ValueError('Unknown fold unit')\n",
+            "    from .data import Dataset\n",
+            "    indices = fold['train'] + fold['valid']\n",
+            "    if (any(type(i) is not int for i in indices)\n",
+            "            or Counter(indices) != Counter(range(len(dataset.rows)))\n",
+            "            or not fold['train'] or not fold['valid']):\n",
+            "        raise ValueError('Invalid sample fold coverage or overlapping indices')\n",
+            "    def subset(chosen):\n",
+            "        rows = [dataset.rows[i] for i in chosen]\n",
+            "        words = {r['word'] for r in rows}\n",
+            "        return Dataset(rows, {w: d for w, d in dataset.definitions.items() if w in words})\n",
+            "    return subset(fold['train']), subset(fold['valid'])\n"
+          ]
+        }
+      ]
+    },
+    "src/semeval_task3/pipeline.py": {
+      "base_sha256": "e6953526bebc1caa48b5a5338a7bf98b631503e045094113bd09f0e4a149afa8",
+      "result_sha256": "2dbb199154c43158cdd0caba976a2205c3a016e5ea314843c9d3d858abd3eb17",
+      "changes": [
+        {
+          "start": 7,
+          "old": [
+            "from .splits import make_folds,inner_folds,check_folds,ordered,validate_oof\n"
+          ],
+          "new": [
+            "from .splits import make_folds,inner_folds,check_folds,ordered,validate_oof,fold_datasets\n"
+          ]
+        },
+        {
+          "start": 198,
+          "old": [
+            "                tr,va = train.select(fold['train']),train.select(fold['valid'])\n"
+          ],
+          "new": [
+            "                tr,va = fold_datasets(train, fold)\n"
+          ]
+        },
+        {
+          "start": 200,
+          "old": [
+            "                directory = self.directory/'inner'/fingerprint({'train':tr.words,'valid':va.words,'spec':spec,'setting':setting})[:16]\n"
+          ],
+          "new": [
+            "                fit_key = {'train':tr.words,'valid':va.words,'spec':spec,'setting':setting}\n",
+            "                if fold.get('unit') == 'sample':\n",
+            "                    fit_key.update(train_keys=list(map(key, tr.rows)), valid_keys=list(map(key, va.rows)))\n",
+            "                directory = self.directory/'inner'/fingerprint(fit_key)[:16]\n"
+          ]
+        }
+      ]
+    },
+    "src/semeval_task3/s2_metrics.py": {
+      "base_sha256": "2de6ca6360c7b54ccbef407266d342be47575d09159e81414c03989409a38589",
+      "result_sha256": "0d285899e47d925066b9debf30408cbe8f3baa8837d1e0e7003dd05d296245c1",
+      "changes": [
+        {
+          "start": 49,
+          "old": [],
+          "new": [
+            "        errors = []\n",
+            "        if np.all(pred == 0): errors.append('all_negative')\n",
+            "        if np.all(pred == 1): errors.append('all_positive')\n",
+            "        if tp == 0 and tp+fn: errors.append('zero_positive_recall')\n",
+            "        if tn == 0 and tn+fp: errors.append('zero_negative_recall')\n"
+          ]
+        },
+        {
+          "start": 50,
+          "old": [],
+          "new": [
+            "                       'positive_count': tp+fn, 'negative_count': tn+fp,\n",
+            "                       'positive_ratio': (tp+fn)/len(gold), 'error_types': errors,\n"
+          ]
+        }
+      ]
+    },
+    "src/semeval_task3/training.py": {
+      "base_sha256": "bbbab189b61c2ce676a523e1c92f3887323007f5b6d1768d1e86baee39e3f6a6",
+      "result_sha256": "c98fb38e3f0cd8c0f6cd78bee3b6c766572b81417a1aa1214ef4513d38396647",
+      "changes": [
+        {
+          "start": 10,
+          "old": [
+            "from .encoding import pair_inputs,VIEW_VERSION\n"
+          ],
+          "new": [
+            "from .encoding import pair_inputs,mask_target,VIEW_VERSION\n"
+          ]
+        },
+        {
+          "start": 87,
+          "old": [
+            "    if balance == 'word_class':\n"
+          ],
+          "new": [
+            "    if balance in ('word_class', 'word_class_sqrt'):\n"
+          ]
+        },
+        {
+          "start": 89,
+          "old": [
+            "        weights = {(word,label): counts[word]/(2*count) for (word,label),count in class_counts.items()\n",
+            "                   if (word,1-label) in class_counts}\n"
+          ],
+          "new": [
+            "        alpha = .5 if balance == 'word_class_sqrt' else 1.\n",
+            "        weights = {(word,label): (counts[word]/(2*count))**alpha for (word,label),count in class_counts.items()\n",
+            "                   if balance == 'word_class_sqrt' or (word,1-label) in class_counts}\n"
+          ]
+        },
+        {
+          "start": 96,
+          "old": [],
+          "new": [
+            "\n",
+            "\n",
+            "def epoch_target_features(examples, plain, masked, probability, seed, epoch):\n",
+            "    \"\"\"Stateless per-epoch dropout, stable across microbatches, OOM and resume.\"\"\"\n",
+            "    if not math.isfinite(probability) or not 0 <= probability <= 1:\n",
+            "        raise ValueError('Target dropout probability must be in [0, 1]')\n",
+            "    if not probability:\n",
+            "        return plain\n",
+            "    if len(examples) != len(plain) or len(plain) != len(masked):\n",
+            "        raise ValueError('Target dropout features are not aligned')\n",
+            "    return [masked[i] if int(fingerprint([seed, epoch, key(e['left'])])[:16], 16)/2**64 < probability\n",
+            "            else plain[i] for i, e in enumerate(examples)]\n"
+          ]
+        },
+        {
+          "start": 308,
+          "old": [
+            "                            self.tokenizer, self.config.get('max_length', 256)) for e in examples]\n"
+          ],
+          "new": [
+            "                            self.tokenizer, self.config.get('max_length', 256),\n",
+            "                            definition_first=self.config.get('definition_first', False)) for e in examples]\n"
+          ]
+        },
+        {
+          "start": 375,
+          "old": [],
+          "new": [
+            "        dropout = config.get('target_dropout', 0.)\n",
+            "        if not math.isfinite(dropout) or not 0 <= dropout <= 1:\n",
+            "            raise ValueError('Target dropout probability must be in [0, 1]')\n",
+            "        masked_features = []\n",
+            "        if dropout:\n",
+            "            token = self.tokenizer.mask_token\n",
+            "            if not token or any(not isinstance(e['right'], str) for e in examples):\n",
+            "                raise ValueError('Target dropout requires definition pairs and a tokenizer mask token')\n",
+            "            masked_features = self.tokenize([{**e, 'left': mask_target(e['left'], token)} for e in examples])\n"
+          ]
+        },
+        {
+          "start": 425,
+          "old": [],
+          "new": [
+            "            epoch_features = epoch_target_features(examples, features, masked_features, dropout, seed, epoch)\n"
+          ]
+        },
+        {
+          "start": 448,
+          "old": [
+            "                            batch = self._batch([features[i] for i in chosen])\n"
+          ],
+          "new": [
+            "                            batch = self._batch([epoch_features[i] for i in chosen])\n"
+          ]
+        }
+      ]
+    }
+  }
+}

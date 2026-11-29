@@ -1,0 +1,8711 @@
+{
+ "adapter_sha256": "7fb3888d1c6d00f0401471deb99d1a71b2fdf78bbcf8714e67449981a9e597e4",
+ "package_sha256": "4ba4178e1042a225680c81377589f3d075189bc5d7d37a051c66b9b49c3b241b",
+ "official_commit": "0e69238bf8b69b4ea0933627ed14e6ca2769d670",
+ "cases": [
+  {
+   "name": "perfect",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      1
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 1.0,
+    "spearman_1b": 0.9999999999999999,
+    "mean_word_f1_subtask2": 1.0
+   }
+  },
+  {
+   "name": "renamed",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      9
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 1.0,
+    "spearman_1b": 0.9999999999999999,
+    "mean_word_f1_subtask2": 1.0
+   }
+  },
+  {
+   "name": "overlap",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      7
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      7,
+      9
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      7,
+      9
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 0.6327272727272727,
+    "spearman_1b": 0.0,
+    "mean_word_f1_subtask2": 1.0
+   }
+  },
+  {
+   "name": "missing_period",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "period_label": "1920-1929",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      1
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      1
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 1.0,
+    "spearman_1b": 0.9999999999999999,
+    "mean_word_f1_subtask2": 1.0
+   }
+  },
+  {
+   "name": "constant_positive",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      0
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 0.717948717948718,
+    "spearman_1b": 0.0,
+    "mean_word_f1_subtask2": 0.26666666666666666
+   }
+  },
+  {
+   "name": "constant_negative",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      1
+     ],
+     "label2": 1
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      0
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 0
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 0.717948717948718,
+    "spearman_1b": 0.0,
+    "mean_word_f1_subtask2": 0.38095238095238093
+   }
+  },
+  {
+   "name": "ties",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_00",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_01",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_02",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_03",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_04",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_05",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_06",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_07",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_08",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_09",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_10",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_11",
+     "period_label": "1920-1929",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_11",
+     "label": [
+      0
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_01",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_03",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_05",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_07",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_09",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1920-1929_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_01",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_03",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_05",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_07",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_09",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1920-1929_11",
+     "label": 0
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 1.0,
+    "spearman_1b": 0.0,
+    "mean_word_f1_subtask2": 1.0
+   }
+  },
+  {
+   "name": "zero_positive",
+   "rows": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "period_label": "1900-1909",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "period_label": "1910-1919",
+     "label1": [
+      0
+     ],
+     "label2": 0
+    }
+   ],
+   "pred1": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": [
+      0
+     ]
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": [
+      0
+     ]
+    }
+   ],
+   "pred2": [
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1900-1909_11",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "alpha",
+     "sentence_id": "alpha_1910-1919_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_01",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_03",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_05",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1900-1909_11",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_00",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_01",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_02",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_03",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_04",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_05",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_06",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_07",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_08",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_09",
+     "label": 1
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_10",
+     "label": 0
+    },
+    {
+     "word": "beta",
+     "sentence_id": "beta_1910-1919_11",
+     "label": 1
+    }
+   ],
+   "expected": {
+    "bcubed_f1": 1.0,
+    "spearman_1b": 0.0,
+    "mean_word_f1_subtask2": 0.3333333333333333
+   }
+  }
+ ]
+}

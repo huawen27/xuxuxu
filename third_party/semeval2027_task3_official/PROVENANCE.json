@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/ChangeIsKey/semeval2027-task3",
+  "commit": "0e69238bf8b69b4ea0933627ed14e6ca2769d670",
+  "commit_date": "2026-11-08T19:27:52+01:00",
+  "retrieved": "2026-11-27",
+  "files": {
+    "evaluation.py": {
+      "sha256": "d18547b57373bba0e1d22c8b2ceb40fb79e9ec5e4a799e177887591673962717",
+      "bytes": 12686
+    },
+    "evaluation_utils.py": {
+      "sha256": "645a42949bc3f2ff6b61a60d084b9ab7fb13280262acf2db69fb2d6a9519840b",
+      "bytes": 12109
+    }
+  },
+  "package": {
+    "path": "official_package.pkg",
+    "sha256": "4ba4178e1042a225680c81377589f3d075189bc5d7d37a051c66b9b49c3b241b"
+  },
+  "notes": "Vendored verbatim from the official repository. The package uses .pkg because Kaggle auto-extracts .zip datasets. Do not edit; regenerate alignment after any upstream change."
+}

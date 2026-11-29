@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.tmp/
+outputs/
+dist/
+.venv/
+*.pt
+*.safetensors
+*.npz
+*.zip
+*.pdf
+
+# Competition data and derived artifacts are not redistributed.
+dev/
+input_data_development/
+data/
+英语合成数据集/
+example_submission/
+models/
+reports/
+结果分析/
+
+# Kaggle build/run artifacts
+kaggle/build/
+kaggle/outputs/
+
+# Internal notes and ad-hoc traces
+README-local.md
+selection-*.json
+docs/internal/
+docs/superpowers/
+docs/implementation/
