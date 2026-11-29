@@ -20,6 +20,7 @@ import numpy as np
 from semeval_task3.artifacts import export_submission
 from semeval_task3.pipeline import predict_final, refit, run_experiment, smoke
 from semeval_task3.runtime import load_json
+from semeval_task3.s2_ensemble import combine_labels, instruct_scores, synthetic_scores, top_quantile_labels
 from semeval_task3.training import CrossEncoder
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +62,9 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--s2-model', type=Path, default=ROOT / 'models' / 'synthetic_pair_large')
     parser.add_argument('--quantile', type=float, default=0.3)
+    parser.add_argument('--s2-mode', choices=['synthetic', 'ensemble'], default='synthetic')
+    parser.add_argument('--instruct-model', default='Qwen/Qwen2.5-7B-Instruct')
+    parser.add_argument('--weight-instruct', type=float, default=0.7)
     parser.add_argument('--objective', default=None,
                         choices=['bcubed_f1', 'spearman_1b', 'combined'])
     parser.add_argument('--weight-1b', type=float, default=None)
@@ -88,12 +92,21 @@ def main():
 
     definitions = {row['word']: row['definition']
                    for row in read_jsonl(Path(args.input) / 'definitions.jsonl')}
-    pred2 = synthetic_predictions(args.s2_model, incoming.rows, definitions, args.quantile)
+    if args.s2_mode == 'ensemble':
+        instruct = instruct_scores(args.instruct_model, incoming.rows, definitions)
+        synthetic = synthetic_scores(Path(args.s2_model), incoming.rows, definitions)
+        pred2 = combine_labels(incoming.rows, instruct, synthetic,
+                               args.weight_instruct, args.quantile)
+    else:
+        synthetic = synthetic_scores(Path(args.s2_model), incoming.rows, definitions)
+        pred2 = top_quantile_labels(incoming.rows, synthetic, args.quantile)
     archive = export_submission(incoming.rows, pred1, pred2, args.output, args.language)
     print(archive)
     summary = dict(s1_experiment=args.s1_experiment, s1_run=str(oof), s1_final=str(final),
-                   s2_model=str(args.s2_model), s2_quantile=args.quantile,
-                   rows=len(incoming.rows), archive=str(archive))
+                   s2_mode=args.s2_mode, s2_model=str(args.s2_model),
+                   s2_instruct_model=args.instruct_model if args.s2_mode == 'ensemble' else None,
+                   s2_weight_instruct=args.weight_instruct if args.s2_mode == 'ensemble' else None,
+                   s2_quantile=args.quantile, rows=len(incoming.rows), archive=str(archive))
     (Path(args.output) / 'final_manifest.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')
 
     if args.validate:

@@ -136,6 +136,10 @@ def run_final(log):
                '--output', RESULTS / 'final_submission', '--validate']
     if PARAMS.get('objective'):
         command += ['--objective', PARAMS['objective']]
+    if PARAMS.get('kclusters_only'):
+        config['induction']['thresholds'] = []
+        config['induction']['quantile_thresholds'] = []
+        config['induction']['methods'] = []
     if PARAMS.get('pair_pretrained'):
         config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
@@ -155,7 +159,8 @@ def run_instruct(log):
                  '--output', RESULTS / 'instruct_sv_eval.json',
                  '--scores', RESULTS / 'instruct_scores.jsonl',
                  '--max-length', PARAMS['max_length'],
-                 '--batch-size', PARAMS['batch_size']], log)
+                 '--batch-size', PARAMS['batch_size'],
+                 '--prompt-style', PARAMS['prompt_style']], log)
 
 
 def run_ensemble_s2(log):
@@ -182,6 +187,10 @@ def run_s1(log):
                   selected_experiments=[PARAMS['experiment_id']])
     if PARAMS.get('objective'):
         config['induction']['objective'] = PARAMS['objective']
+    if PARAMS.get('kclusters_only'):
+        config['induction']['thresholds'] = []
+        config['induction']['quantile_thresholds'] = []
+        config['induction']['methods'] = []
     if PARAMS.get('pair_pretrained'):
         config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
@@ -270,7 +279,12 @@ def main():
     parser.add_argument('--min-clusters', type=int, default=None)
     parser.add_argument('--split-singletons', action='store_true')
     parser.add_argument('--pair-pretrained', default=None)
+    parser.add_argument('--kclusters-only', action='store_true')
     parser.add_argument('--weight-instruct', type=float, default=0.7)
+    parser.add_argument('--prompt-style', default='direct',
+                        choices=['direct', 'definition_first', 'minimal'])
+    parser.add_argument('--s2-mode', default=None, choices=['synthetic', 'ensemble'])
+    parser.add_argument('--instruct-model', default='Qwen/Qwen2.5-7B-Instruct')
     parser.add_argument('--max-length', type=int, default=512)
     parser.add_argument('--batch-size', type=int, default=8)
     parser.add_argument('--no-smoke', action='store_true')
@@ -285,11 +299,14 @@ def main():
         experiment = 'ensemble-s2'
     elif args.task == 'instruct-s2':
         params = dict(task='instruct-s2', model=args.model,
-                      max_length=args.max_length, batch_size=args.batch_size)
+                      max_length=args.max_length, batch_size=args.batch_size,
+                      prompt_style=args.prompt_style)
         experiment = 'instruct-s2'
     elif args.task == 'final':
         params = dict(task='final', experiment_id=args.experiment_id,
-                      objective=args.objective, weight_1b=args.weight_1b)
+                      objective=args.objective, weight_1b=args.weight_1b,
+                      s2_mode=args.s2_mode, instruct_model=args.instruct_model,
+                      weight_instruct=args.weight_instruct)
         experiment = 'final-' + args.experiment_id
     elif args.task == 'syn-export':
         params = dict(task='syn-export', model=args.model)
@@ -321,7 +338,7 @@ def main():
         params = dict(task='s1', experiment_id=args.experiment_id, seed=args.seed,
                       smoke=not args.no_smoke, objective=args.objective, weight_1b=args.weight_1b,
                       min_clusters=args.min_clusters, split_singletons=args.split_singletons,
-                      pair_pretrained=args.pair_pretrained)
+                      pair_pretrained=args.pair_pretrained, kclusters_only=args.kclusters_only)
         experiment = args.experiment_id
 
     directory = BUILD / name
