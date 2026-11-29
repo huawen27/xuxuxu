@@ -66,6 +66,8 @@ def main():
     parser.add_argument('--max-length', type=int, default=512)
     parser.add_argument('--batch-size', type=int, default=8)
     parser.add_argument('--quantile', type=float, default=0.3)
+    parser.add_argument('--prompt-style', default='direct',
+                        choices=['direct', 'definition_first', 'minimal'])
     args = parser.parse_args()
 
     import torch
@@ -103,14 +105,27 @@ def main():
 
     prompts = []
     for row in usages:
+        marked = marked_text(row)
+        definition = definitions[row['word']]
+        if args.prompt_style == 'definition_first':
+            question = (f"Definition: {definition}\n"
+                        f"Target word: {row['word']}\n"
+                        f"Sentence: {marked}\n"
+                        'Is the target word (marked with [[...]]) used in the sense given by the definition? '
+                        'Answer yes or no.')
+        elif args.prompt_style == 'minimal':
+            question = (f"Sentence: {marked}\n"
+                        f"Definition of {row['word']}: {definition}\n"
+                        'Does the sentence use the word in this sense? Answer yes or no.')
+        else:
+            question = (f"Target word: {row['word']}\n"
+                        f"Definition: {definition}\n"
+                        f"Sentence: {marked}\n"
+                        'Does the use of the target word (marked with [[...]]) express the definition? '
+                        'Answer yes or no.')
         messages = [
             {'role': 'system', 'content': 'You are a careful Swedish lexicographer. Answer only yes or no.'},
-            {'role': 'user', 'content': (
-                f"Target word: {row['word']}\n"
-                f"Definition: {definitions[row['word']]}\n"
-                f"Sentence: {marked_text(row)}\n"
-                'Does the use of the target word (marked with [[...]]) express the definition? '
-                'Answer yes or no.')},
+            {'role': 'user', 'content': question},
         ]
         prompts.append(tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True))
 
