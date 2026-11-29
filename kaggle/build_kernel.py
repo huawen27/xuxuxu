@@ -136,6 +136,8 @@ def run_final(log):
                '--output', RESULTS / 'final_submission', '--validate']
     if PARAMS.get('objective'):
         command += ['--objective', PARAMS['objective']]
+    if PARAMS.get('pair_pretrained'):
+        config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
         config['induction']['split_singletons'] = True
     if PARAMS.get('min_clusters') is not None:
@@ -157,6 +159,8 @@ def run_s1(log):
                   selected_experiments=[PARAMS['experiment_id']])
     if PARAMS.get('objective'):
         config['induction']['objective'] = PARAMS['objective']
+    if PARAMS.get('pair_pretrained'):
+        config['induction']['pair_pretrained'] = PARAMS['pair_pretrained']
     if PARAMS.get('split_singletons'):
         config['induction']['split_singletons'] = True
     if PARAMS.get('min_clusters') is not None:
@@ -238,6 +242,7 @@ def main():
     parser.add_argument('--weight-1b', type=float, default=None)
     parser.add_argument('--min-clusters', type=int, default=None)
     parser.add_argument('--split-singletons', action='store_true')
+    parser.add_argument('--pair-pretrained', default=None)
     parser.add_argument('--no-smoke', action='store_true')
     args = parser.parse_args()
 
@@ -277,7 +282,8 @@ def main():
     else:
         params = dict(task='s1', experiment_id=args.experiment_id, seed=args.seed,
                       smoke=not args.no_smoke, objective=args.objective, weight_1b=args.weight_1b,
-                      min_clusters=args.min_clusters, split_singletons=args.split_singletons)
+                      min_clusters=args.min_clusters, split_singletons=args.split_singletons,
+                      pair_pretrained=args.pair_pretrained)
         experiment = args.experiment_id
 
     directory = BUILD / name

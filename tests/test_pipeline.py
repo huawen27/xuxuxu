@@ -24,6 +24,22 @@ class PipelineTests(unittest.TestCase):
         selector.experiment_id='S1-04'
         with self.assertRaises(ValueError): selector._combine({'w':[sim,sim]}, {'weights':[1,1,1]})
 
+    def test_frozen_fusion_combines_two_signals(self):
+        rows = [dict(word='w', sentence_id=str(i), text='x', start=0, end=1,
+                     period_label='1', label1=[i//2], label2=i%2) for i in range(4)]
+        ds = Dataset(rows, {'w': 'def'})
+        first = np.array([[1, .9, 0, 0], [.9, 1, 0, 0], [0, 0, 1, .9], [0, 0, .9, 1.]])
+        second = np.array([[1, .8, 0, 0], [.8, 1, 0, 0], [0, 0, 1, .8], [0, 0, .8, 1.]])
+        selector = InductionSelector(ds, {'lexeme': {'w': first}, 'durel': {'w': second}},
+                                     ReferenceScorer(),
+                                     {'fusion_weights': [[1, 0], [0, 1], [.5, .5]],
+                                      'thresholds': [.3], 'overlap_thresholds': [None],
+                                      'methods': ['average'], 'objective': 'bcubed_f1'},
+                                     'S1-06')
+        combined = selector._combine({'w': [first, second]}, {'weights': [.5, .5]})
+        np.testing.assert_allclose(combined['w'], (first + second) / 2)
+        self.assertEqual(len(selector._grid()), 3)
+
     def test_export_matches_official_evaluator(self):
         import json, subprocess, sys
         project=Path(__file__).resolve().parents[1]

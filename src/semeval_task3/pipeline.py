@@ -94,10 +94,15 @@ class InductionSelector:
     def has_pair(self): return self.experiment_id in ('S1-04','S1-05')
 
     def _signal_names(self):
-        return ['lexeme','durel'] if self.experiment_id=='S1-05' else ['durel' if self.experiment_id=='S1-02' else 'lexeme']
+        if self.experiment_id in ('S1-05', 'S1-06'):
+            return ['lexeme', 'durel']
+        return ['durel' if self.experiment_id=='S1-02' else 'lexeme']
 
     def _matrices(self,train,valid,model_choice,tag,restore=False):
         names = self._signal_names()
+        pretrained = self.config.get('pair_pretrained')
+        if self.experiment_id == 'S1-06':
+            return {w: [self.signals[name][w] for name in names] for w in valid.words}, None
         if not self.has_pair:
             return {w:self.signals[names[0]][w] for w in valid.words},None
         directory = self.directory/'pair_models'/tag/fingerprint(model_choice)[:12]
@@ -108,11 +113,10 @@ class InductionSelector:
         if cache_path.exists():
             cached=load_json(cache_path)
             if cached['identity']!=cache_identity: raise ValueError('Pair signal cache identity mismatch')
-            if tag.startswith('select-'): retire_completed_payloads(directory,keep_weights=False)
+            if tag.startswith('select-') and not pretrained: retire_completed_payloads(directory,keep_weights=False)
             return {w:[np.array(m) for m in components] for w,components in cached['matrices'].items()},cached['metadata']
         pairs = _pairs_for_calibration(train,self.config.get('pair_limit',2000),self.seed)
         cfg = {**self.training_config,'learning_rate':model_choice.get('learning_rate',(self.training_config.get('learning_rates') or [2e-5])[0])}
-        pretrained = self.config.get('pair_pretrained')
         if pretrained:
             manifest = load_json(Path(pretrained) / 'model_manifest.json')
             if manifest['spec']['name'] != self.model_spec['name']:
@@ -145,13 +149,20 @@ class InductionSelector:
             metadata = {'model_path':str(directory.resolve()),'spec':self.model_spec,'config':cfg,'pair_calibration':pair_cal,'calibrations':calibrations,'names':names}
             atomic_json(directory/'signal_manifest.json',metadata)
             atomic_json(cache_path,{'identity':cache_identity,'metadata':metadata,'matrices':{w:[m.tolist() for m in components] for w,components in matrices.items()}})
-            if tag.startswith('select-'): retire_completed_payloads(directory,keep_weights=False)
+            if tag.startswith('select-') and not pretrained: retire_completed_payloads(directory,keep_weights=False)
             return matrices,metadata
         finally: model.close()
 
     def _grid(self):
         overlaps = [None]+self.config.get('overlap_thresholds',[.7,.8,.9]) if self.experiment_id in ('S1-03','S1-05') else [None]
-        weights = self.config.get('fusion_weights',[[.5,.5]]) if self.experiment_id=='S1-04' else self.config.get('three_signal_weights',[[1/3]*3]) if self.experiment_id=='S1-05' else [None]
+        if self.experiment_id == 'S1-06':
+            weights = self.config.get('fusion_weights', [[1,0],[0,1],[.5,.5]])
+        elif self.experiment_id == 'S1-04':
+            weights = self.config.get('fusion_weights', [[.5,.5]])
+        elif self.experiment_id == 'S1-05':
+            weights = self.config.get('three_signal_weights', [[1/3]*3])
+        else:
+            weights = [None]
         bases = [{'threshold':t,'mode':'absolute'} for t in self.config.get('thresholds',[.3])]
         bases += [{'quantile':q,'mode':'quantile_distance'} for q in self.config.get('quantile_thresholds',[])]
         min_clusters = self.config.get('min_clusters')
@@ -170,6 +181,13 @@ class InductionSelector:
         return choices
 
     def _combine(self,matrices,choice):
+        if self.experiment_id == 'S1-06':
+            weights = np.asarray(choice['weights'], float)
+            if (np.any(weights < 0) or not np.isfinite(weights).all() or weights.sum() <= 0
+                    or any(len(components) != len(weights) for components in matrices.values())):
+                raise ValueError('Invalid frozen fusion weights')
+            return {w: sum(a * m for a, m in zip(weights / weights.sum(), components))
+                    for w, components in matrices.items()}
         if not self.has_pair: return matrices
         weights = np.asarray(choice['weights'],float)
         if np.any(weights<0) or not np.isfinite(weights).all() or weights.sum()<=0 or any(len(components)!=len(weights) for components in matrices.values()): raise ValueError('Invalid similarity fusion weights')
@@ -355,7 +373,8 @@ class ClassifierSelector:
 
 
 def _frozen_signals(ds,config,experiment_id):
-    names = ['lexeme','durel'] if experiment_id=='S1-05' else ['durel'] if experiment_id=='S1-02' else ['lexeme']
+    names = (['lexeme','durel'] if experiment_id in ('S1-05','S1-06')
+             else ['durel'] if experiment_id=='S1-02' else ['lexeme'])
     signals={}
     for name in names:
         vectors = frozen_embeddings(ds.unlabeled().rows,config['models'][name],config['cache_dir'],config['induction'].get('max_length',128),config['induction'].get('batch_size',16))
@@ -374,7 +393,7 @@ def _selector(ds,config,experiment_id,directory,scorer,seed):
 
 def _resolve_models(config,experiment_id,run):
     needs = {'S1-00':[],'S1-01':['lexeme'],'S1-02':['durel'],'S1-03':['lexeme'],'S1-04':['lexeme','xlmr_base'],
-             'S1-05':['lexeme','durel','xlmr_base'],'S2-00':[],'S2-01':['xlmr_base'],'S2-02':['xlmr_large'],'S2-03':['kb_bert'],
+             'S1-05':['lexeme','durel','xlmr_base'],'S1-06':['lexeme','durel'],'S2-00':[],'S2-01':['xlmr_base'],'S2-02':['xlmr_large'],'S2-03':['kb_bert'],
              'S2-04':config.get('ensemble_members',['xlmr_base','xlmr_large','kb_bert'])}[experiment_id]
     path=run.path/'model_lock.json'; lock=load_json(path) if path.exists() else {}
     result=copy.deepcopy(config)
@@ -552,7 +571,11 @@ def predict_final(run_path,input_dir):
         return incoming,prediction_rows(incoming.rows,apply_decision(choice,incoming.rows,probs))
     signals=_frozen_signals(incoming,cfg,experiment_id)
     selector=InductionSelector(incoming,signals,None,cfg['induction'],experiment_id)
-    if not selector.has_pair:
+    if selector.experiment_id == 'S1-06':
+        names = selector._signal_names()
+        matrices = {w: [signals[name][w] for name in names] for w in incoming.words}
+        matrices = selector._combine(matrices, choice)
+    elif not selector.has_pair:
         matrices={w:signals[selector._signal_names()[0]][w] for w in incoming.words}
     else:
         meta=load_json(run.path/'models/refit-final.json')
