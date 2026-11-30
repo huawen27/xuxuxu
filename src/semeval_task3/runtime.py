@@ -26,6 +26,11 @@ def file_hash(path):
     return h.hexdigest()
 
 
+def text_hash(path):
+    data = Path(path).read_text(encoding='utf-8').replace(chr(13)+chr(10), chr(10)).replace(chr(13), chr(10))
+    return hashlib.sha256(data.encode('utf-8')).hexdigest()
+
+
 def load_json(path):
     return json.loads(Path(path).read_text(encoding='utf-8-sig'))
 

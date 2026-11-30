@@ -24,6 +24,12 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def text_sha256(path):
+    import hashlib
+    data = Path(path).read_text(encoding='utf-8').replace(chr(13)+chr(10), chr(10)).replace(chr(13), chr(10))
+    return hashlib.sha256(data.encode('utf-8')).hexdigest()
+
+
 def make_rows(word, period_labels):
     rows = []
     for period, labels in period_labels:
@@ -122,7 +128,7 @@ def main():
         print(name, expected)
 
     alignment = {
-        'adapter_sha256': sha256(ADAPTER),
+        'adapter_sha256': text_sha256(ADAPTER),
         'package_sha256': sha256(PACKAGE),
         'official_commit': '0e69238bf8b69b4ea0933627ed14e6ca2769d670',
         'cases': cases,

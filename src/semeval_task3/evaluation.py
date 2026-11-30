@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 from .data import key
 from .splits import ordered
-from .runtime import file_hash,load_json
+from .runtime import file_hash,load_json,text_hash
 
 
 def pair_errors(rows,predictions,limit=50):
@@ -109,7 +109,7 @@ class OfficialScorer:
     cases (rows/pred1/pred2/expected). See README. Merely loading code is unverified.
     """
     def __init__(self,adapter,package,version,alignment=None):
-        self.adapter_hash,self.package_hash = file_hash(adapter),file_hash(package)
+        self.adapter_hash,self.package_hash = text_hash(adapter),file_hash(package)
         self.version = version+'-'+self.package_hash[:12]+'-'+self.adapter_hash[:12]
         spec = importlib.util.spec_from_file_location('task3_official_adapter',adapter)
         module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
