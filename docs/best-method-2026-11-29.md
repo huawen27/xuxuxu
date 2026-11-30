@@ -12,7 +12,7 @@ AutoDL RTX 4080 32GB 上使用 Qwen2.5-14B-Instruct（bnb 4-bit），测试三�
 | 定义优先 | 0.5703 | 0.5922 |
 | **极简** | **0.5920** | **0.6322** |
 
-最终 S2 采用 **14B + 极简提示词 + 每词 Otsu**，dev 官方 macro-F1 **0.6322**。与 S1-02-k 组合的新提交：1a 0.8021、1b 0.6682、S2 0.6322，文件在 `结果分析/2026_11_30/final-14b-minimal/`，本地备份 `backups/2026-11-30-14b-minimal/`。标签 `best-s2-14b-2026-11-30`。
+最终 S2 采用 **14B + 极简提示词 + 每词 Otsu**，dev 官方 macro-F1 **0.6322**。最终导出流程 `run_final_export.py --s2-mode instruct --prompt-style minimal --threshold-rule otsu` 已在 AutoDL 上用 S1-00 端到端验证（S2 0.6322）。32B 因 CUDA/AWQ 依赖限制停止，保留 14B。与 S1-02-k 组合的新提交：1a 0.8021、1b 0.6682、S2 0.6322，文件在 `结果分析/2026_11_30/final-14b-minimal/`，本地备份 `backups/2026-11-30-14b-minimal/`。标签 `best-s2-14b-2026-11-30`。
 
 ## 0. 2026-11-29 晚间更新（instruct）
 
