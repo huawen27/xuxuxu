@@ -152,15 +152,17 @@ def run_final(log):
 
 
 def run_instruct(log):
-    run_command([sys.executable, '-m', 'pip', 'install', '-q',
-                 'bitsandbytes>=0.43', 'accelerate>=0.33'], log)
+    packages = ['accelerate>=0.33']
+    packages += ['gptqmodel>=2.0'] if PARAMS.get('load_mode') == 'awq' else ['bitsandbytes>=0.43']
+    run_command([sys.executable, '-m', 'pip', 'install', '-q', *packages], log)
     run_command([sys.executable, '-X', 'utf8', 'scripts/instruct_s2.py',
                  '--model', PARAMS['model'], '--data', PROJECT / 'dev' / 'SV',
                  '--output', RESULTS / 'instruct_sv_eval.json',
                  '--scores', RESULTS / 'instruct_scores.jsonl',
                  '--max-length', PARAMS['max_length'],
                  '--batch-size', PARAMS['batch_size'],
-                 '--prompt-style', PARAMS['prompt_style']], log)
+                 '--prompt-style', PARAMS['prompt_style'],
+                 '--load-mode', PARAMS['load_mode']], log)
 
 
 def run_ensemble_s2(log):
@@ -283,6 +285,7 @@ def main():
     parser.add_argument('--weight-instruct', type=float, default=0.7)
     parser.add_argument('--prompt-style', default='direct',
                         choices=['direct', 'definition_first', 'minimal'])
+    parser.add_argument('--load-mode', default='bnb', choices=['bnb', 'awq'])
     parser.add_argument('--s2-mode', default=None, choices=['synthetic', 'ensemble'])
     parser.add_argument('--instruct-model', default='Qwen/Qwen2.5-7B-Instruct')
     parser.add_argument('--max-length', type=int, default=512)
@@ -300,7 +303,7 @@ def main():
     elif args.task == 'instruct-s2':
         params = dict(task='instruct-s2', model=args.model,
                       max_length=args.max_length, batch_size=args.batch_size,
-                      prompt_style=args.prompt_style)
+                      prompt_style=args.prompt_style, load_mode=args.load_mode)
         experiment = 'instruct-s2'
     elif args.task == 'final':
         params = dict(task='final', experiment_id=args.experiment_id,

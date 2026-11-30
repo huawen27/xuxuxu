@@ -14,18 +14,22 @@ def marked_text(row):
     return text[:start] + '[[' + text[start:end] + ']]' + text[end:]
 
 
-def instruct_scores(model_name, usages, definitions, max_length=512, batch_size=4):
+def instruct_scores(model_name, usages, definitions, max_length=512, batch_size=4, load_mode='bnb'):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     tokenizer.padding_side = 'left'
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
-    quantization = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
-                                      bnb_4bit_compute_dtype=torch.float16,
-                                      bnb_4bit_use_double_quant=True)
-    model = AutoModelForCausalLM.from_pretrained(model_name, quantization_config=quantization,
-                                                 device_map='auto', torch_dtype=torch.float16)
+    if load_mode == 'awq':
+        model = AutoModelForCausalLM.from_pretrained(model_name, device_map='auto',
+                                                     torch_dtype=torch.float16)
+    else:
+        quantization = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
+                                          bnb_4bit_compute_dtype=torch.float16,
+                                          bnb_4bit_use_double_quant=True)
+        model = AutoModelForCausalLM.from_pretrained(model_name, quantization_config=quantization,
+                                                     device_map='auto', torch_dtype=torch.float16)
     model.eval()
 
     def first_ids(words):

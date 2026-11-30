@@ -68,6 +68,7 @@ def main():
     parser.add_argument('--quantile', type=float, default=0.3)
     parser.add_argument('--prompt-style', default='direct',
                         choices=['direct', 'definition_first', 'minimal'])
+    parser.add_argument('--load-mode', default='bnb', choices=['bnb', 'awq'])
     args = parser.parse_args()
 
     import torch
@@ -84,11 +85,15 @@ def main():
     tokenizer.padding_side = 'left'
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
-    quantization = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
-                                      bnb_4bit_compute_dtype=torch.float16,
-                                      bnb_4bit_use_double_quant=True)
-    model = AutoModelForCausalLM.from_pretrained(args.model, quantization_config=quantization,
-                                                 device_map='auto', torch_dtype=torch.float16)
+    if args.load_mode == 'awq':
+        model = AutoModelForCausalLM.from_pretrained(args.model, device_map='auto',
+                                                     torch_dtype=torch.float16)
+    else:
+        quantization = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
+                                          bnb_4bit_compute_dtype=torch.float16,
+                                          bnb_4bit_use_double_quant=True)
+        model = AutoModelForCausalLM.from_pretrained(args.model, quantization_config=quantization,
+                                                     device_map='auto', torch_dtype=torch.float16)
     model.eval()
 
     def first_ids(words):
