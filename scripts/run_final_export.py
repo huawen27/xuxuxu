@@ -112,17 +112,18 @@ def main():
     print(archive)
     summary = dict(s1_experiment=args.s1_experiment, s1_run=str(oof), s1_final=str(final),
                    s2_mode=args.s2_mode, s2_model=str(args.s2_model),
-                   s2_instruct_model=args.instruct_model if args.s2_mode == 'ensemble' else None,
+                   s2_instruct_model=args.instruct_model if args.s2_mode in ('ensemble', 'instruct') else None,
+                   s2_prompt_style=args.prompt_style, s2_threshold_rule=args.threshold_rule,
                    s2_weight_instruct=args.weight_instruct if args.s2_mode == 'ensemble' else None,
                    s2_quantile=args.quantile, rows=len(incoming.rows), archive=str(archive))
     (Path(args.output) / 'final_manifest.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')
 
     if args.validate:
-        gold = args.gold or project / 'dev'
-        results = Path(args.output) / 'official_results.json'
+        gold = Path(args.gold or project / 'dev').resolve()
+        results = (Path(args.output) / 'official_results.json').resolve()
         official = project / 'third_party' / 'semeval2027_task3_official'
         subprocess.run([sys.executable, '-X', 'utf8', str(official / 'evaluation.py'),
-                        str(archive), str(gold), '-o', str(results)],
+                        str(Path(archive).resolve()), str(gold), '-o', str(results)],
                        cwd=official, check=True, capture_output=True, text=True)
         print(json.dumps(json.loads(results.read_text(encoding='utf-8'))['results'], indent=2))
 

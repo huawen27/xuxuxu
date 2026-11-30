@@ -44,11 +44,18 @@ def instruct_scores(model_name, usages, definitions, max_length=512, batch_size=
     no_ids = first_ids(['no', 'No', ' no', ' No'])
     prompts = []
     for row in usages:
-        question = (f"Target word: {row['word']}\n"
-                    f"Definition: {definitions[row['word']]}\n"
-                    f"Sentence: {marked_text(row)}\n"
-                    'Does the use of the target word (marked with [[...]]) express the definition? '
-                    'Answer yes or no.')
+        marked = marked_text(row)
+        definition = definitions[row['word']]
+        if prompt_style == 'minimal':
+            question = (f"Sentence: {marked}\n"
+                        f"Definition of {row['word']}: {definition}\n"
+                        'Does the sentence use the word in this sense? Answer yes or no.')
+        else:
+            question = (f"Target word: {row['word']}\n"
+                        f"Definition: {definition}\n"
+                        f"Sentence: {marked}\n"
+                        'Does the use of the target word (marked with [[...]]) express the definition? '
+                        'Answer yes or no.')
         messages = [
             {'role': 'system', 'content': 'You are a careful Swedish lexicographer. Answer only yes or no.'},
             {'role': 'user', 'content': question},
