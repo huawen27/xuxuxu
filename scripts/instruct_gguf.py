@@ -104,7 +104,11 @@ def main():
         tokens = llama.tokenize(prompt.encode('utf-8'), add_bos=False, special=True)[:args.max_length]
         llama.reset()
         llama.eval(tokens)
-        logits = np.asarray(llama.scores[-1], dtype=float)
+        scores_array = llama.scores
+        if getattr(scores_array, 'ndim', 1) > 1:
+            logits = np.asarray(scores_array[llama.n_tokens - 1], dtype=float)
+        else:
+            logits = np.asarray(scores_array[-1], dtype=float)
         score = float(np.logaddexp.reduce(logits[yes_ids]) - np.logaddexp.reduce(logits[no_ids]))
         scores.append(score)
         if (index + 1) % 25 == 0:
