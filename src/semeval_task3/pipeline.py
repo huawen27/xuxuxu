@@ -154,7 +154,7 @@ class InductionSelector:
         finally: model.close()
 
     def _grid(self):
-        overlaps = [None]+self.config.get('overlap_thresholds',[.7,.8,.9]) if self.experiment_id in ('S1-03','S1-05') else [None]
+        overlaps = [None]+self.config.get('overlap_thresholds',[.7,.8,.9]) if self.experiment_id in ('S1-02','S1-03','S1-05') else [None]
         if self.experiment_id == 'S1-06':
             weights = self.config.get('fusion_weights', [[1,0],[0,1],[.5,.5]])
         elif self.experiment_id == 'S1-04':
