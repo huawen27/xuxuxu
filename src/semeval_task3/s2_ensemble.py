@@ -14,7 +14,7 @@ def marked_text(row):
     return text[:start] + '[[' + text[start:end] + ']]' + text[end:]
 
 
-def instruct_scores(model_name, usages, definitions, max_length=512, batch_size=4, load_mode='bnb'):
+def instruct_scores(model_name, usages, definitions, max_length=512, batch_size=4, load_mode='bnb', prompt_style='direct'):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
     tokenizer = AutoTokenizer.from_pretrained(model_name)
@@ -86,6 +86,23 @@ def synthetic_scores(model_dir, usages, definitions):
         return np.asarray(model.predict(examples))
     finally:
         model.close()
+
+
+def otsu_labels(usages, scores):
+    from .decisions import otsu_threshold
+    by_word = defaultdict(list)
+    for index, row in enumerate(usages):
+        by_word[row['word']].append(index)
+    labels = np.zeros(len(usages), dtype=int)
+    for indices in by_word.values():
+        indices = np.asarray(indices)
+        values = scores[indices]
+        threshold = otsu_threshold(values)
+        if threshold is None:
+            threshold = float(np.median(values))
+        labels[indices] = (values >= threshold).astype(int)
+    return [dict(word=row['word'], sentence_id=row['sentence_id'], label=int(label))
+            for row, label in zip(usages, labels)]
 
 
 def top_quantile_labels(usages, scores, quantile):

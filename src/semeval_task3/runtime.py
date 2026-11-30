@@ -66,7 +66,8 @@ def environment(gpu=False):
 
 def require_colab_gpu():
     hosted = (os.environ.get('COLAB_RELEASE_TAG') or os.environ.get('COLAB_GPU')
-              or os.environ.get('KAGGLE_KERNEL_RUN_TYPE'))
+              or os.environ.get('KAGGLE_KERNEL_RUN_TYPE')
+              or os.environ.get('SEMEVAL_HOSTED_GPU'))
     if not hosted:
         raise RuntimeError('Model execution is restricted to hosted Colab/Kaggle GPUs; '
                            'local model execution is disabled.')
