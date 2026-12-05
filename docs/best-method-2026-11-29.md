@@ -2,6 +2,47 @@
 
 本文件记录在尝试 instruct 方案之前的最佳瑞典语配置、结果与复现方式。instruct 实验使用独立分支和新实验 ID，不覆盖本快照。
 
+## 0.3 2026-11-30 阈值规则：幂变换 Otsu（当前最佳）
+
+32B 的 yes/no 分数是 log-odds；负例尾部很长，逐词直接 Otsu 的切点会被极端负分拉低，正例率被高估。先做保号幂变换 `sign(s)·|s|^0.6`，在变换空间做 Otsu，再把切点逆变换回原尺度：
+
+| 规则（32B，极简提示词） | dev macro-F1 |
+|---|---:|
+| 每词 30% 分位 | 0.5908 |
+| 每词 Otsu | 0.6417 |
+| **每词 幂变换 Otsu（α=0.6）** | **0.6932** |
+| 逐词最优阈值（oracle） | 0.7286 |
+
+α=0.6 在 10 折 leave-one-word-out 中每折都被选中（LOWO 均值 0.6932）；逐词 bootstrap 相对原 Otsu 平均 +0.052（95% CI +0.012..+0.097），10 个词中 8 个提升。`sign(s)·log1p(0.2|s|)` 给 0.6906，说明增益来自尾部压缩，而不是某个特定变换。实现：`decisions.transformed_otsu_threshold`；导出用 `run_final_export.py --s2-mode gguf --gguf-model <gguf> --threshold-rule otsu --otsu-exponent 0.6`，已在 AutoDL 上用 S1-00 端到端验证 S2=0.6932。
+
+负结果：
+
+- 与 14B、few-shot、Swedish 提示词的分数做秩/z 融合，dev 最好 0.7077，但 LOWO 只有 0.6901，低于单模型 0.6932，不采用。
+- Swedish 提示词 + ja/nej：raw Otsu 0.6630，幂变换 0.6755；per-word oracle 0.7452 更高，但阈值更难定。
+- 1-5 评分（expected digit）：raw Otsu 0.5920，中心化幂变换 0.6153，明显低于 yes/no 的分级信号。
+- 14B 1-shot 少样本：0.6131。
+
+最终提交：S1 沿用 S1-02-k 预测，S2 = 32B + 极简提示词 + 幂变换 Otsu，官方评分 1a 0.8021、1b 0.6682、S2 **0.6932**，无格式错误。文件 `结果分析/2026_11_30/final-32b-power/`，本地备份 `backups/2026-11-30-32b-power/`。
+
+## 0.2 2026-11-30 32B GGUF 更新（后被 0.3 的阈值规则超过）
+
+AutoDL RTX 4080 32GB 上用 llama.cpp 对 Qwen2.5-32B-Instruct（Q4_K_M GGUF，5 分片）打分，沿用极简提示词和 yes/no logit 差：
+
+| 方案 | 官方 dev macro-F1 |
+|---|---:|
+| 32B GGUF，固定 30% 分位 | 0.5908 |
+| **32B GGUF，每词 Otsu** | **0.6417** |
+| 32B GGUF，逐词最优阈值（oracle） | 0.7286 |
+| 14B（transformers bnb 4-bit），每词 Otsu | 0.6322 |
+
+32B 比 14B 高 0.0095；逐词看 `förort`、`herre`、`kvinna` 提升，`exportera`、`skär`、`suga` 下降。与 7B、14B、few-shot 的秩融合均变差（最好 0.5843），最终只用 32B 单模型。
+
+负结果：14B leave-one-word-out 1-shot 少样本（`scripts/instruct_fewshot.py`）Otsu 0.6131，低于零样本 0.6322，不采用。
+
+最终提交：S1 沿用 S1-02-k 预测，S2 换成 32B GGUF + 每词 Otsu，官方评分 1a 0.8021、1b 0.6682、S2 **0.6417**，格式错误无。文件 `结果分析/2026_11_30/final-32b-minimal/`，本地备份 `backups/2026-11-30-32b-minimal/`。该 S2 已被 0.3 的幂变换 Otsu（0.6932）取代。
+
+导出：`run_final_export.py` 新增 `--s2-mode gguf --gguf-model <gguf> --threshold-rule otsu`（llama.cpp），并在 AutoDL 上用 S1-00 端到端验证 S2=0.6417。注意 llama.cpp 0.3.38 的 `llama.scores` 是二维数组，须取 `n_tokens-1` 行（commit `fc12d9e`）；GGUF 模型与 llama.cpp 只在 AutoDL 上，测试期需在该机重跑。
+
 ## 0.1 2026-11-30 14B instruct 更新
 
 AutoDL RTX 4080 32GB 上使用 Qwen2.5-14B-Instruct（bnb 4-bit），测试三种提示词：
@@ -12,7 +53,7 @@ AutoDL RTX 4080 32GB 上使用 Qwen2.5-14B-Instruct（bnb 4-bit），测试三�
 | 定义优先 | 0.5703 | 0.5922 |
 | **极简** | **0.5920** | **0.6322** |
 
-最终 S2 采用 **14B + 极简提示词 + 每词 Otsu**，dev 官方 macro-F1 **0.6322**。最终导出流程 `run_final_export.py --s2-mode instruct --prompt-style minimal --threshold-rule otsu` 已在 AutoDL 上用 S1-00 端到端验证（S2 0.6322）。32B 因 CUDA/AWQ 依赖限制停止，保留 14B。与 S1-02-k 组合的新提交：1a 0.8021、1b 0.6682、S2 0.6322，文件在 `结果分析/2026_11_30/final-14b-minimal/`，本地备份 `backups/2026-11-30-14b-minimal/`。标签 `best-s2-14b-2026-11-30`。
+最终 S2 采用 **14B + 极简提示词 + 每词 Otsu**，dev 官方 macro-F1 **0.6322**。最终导出流程 `run_final_export.py --s2-mode instruct --prompt-style minimal --threshold-rule otsu` 已在 AutoDL 上用 S1-00 端到端验证（S2 0.6322）。32B 的 transformers/AWQ 路径因依赖限制未跑通，后改用 GGUF + llama.cpp 成功，见 0.2。与 S1-02-k 组合的新提交：1a 0.8021、1b 0.6682、S2 0.6322，文件在 `结果分析/2026_11_30/final-14b-minimal/`，本地备份 `backups/2026-11-30-14b-minimal/`。标签 `best-s2-14b-2026-11-30`。
 
 ## 0. 2026-11-29 晚间更新（instruct）
 
@@ -56,6 +97,7 @@ AutoDL RTX 4080 32GB 上使用 Qwen2.5-14B-Instruct（bnb 4-bit），测试三�
 已知负结果（不应用于最终提交）：
 
 - silhouette 自动选簇数、只按 1b 选择、1b 权重 0.7、全局最少 2 簇、事后拆分单簇词、XL-LEXEME/XL-DURel 冻结融合；
+- 加入 `complete` linkage 候选（2026-11-30，AutoDL 复跑，临时覆盖 `methods=[average,stability,complete]`，默认 config 未改）：内层 5 折仍全部选 `average` + 绝对阈值 0.4，1a/1b 与基线完全相同（0.8021/0.6682）；
 - 双编码器 + 用例对融合（S1-05）超过 12 小时限制被取消，无结果。
 
 ## 3. 最佳 Subtask 2
