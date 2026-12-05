@@ -37,6 +37,29 @@ def otsu_threshold(values):
     return float(middle if middle > values[index] else values[index + 1])
 
 
+def _signed_power(values, exponent):
+    return np.sign(values) * np.abs(values) ** exponent
+
+
+def transformed_otsu_threshold(values, exponent=0.6):
+    """Otsu on sign-preserving power scores, mapped back to the input scale.
+
+    Raw yes/no log-odds have heavy tails (very confident negatives dominate the
+    between-class variance); a concave power transform (``exponent < 1``)
+    compresses those tails and moves the split to the score bulk.  ``0`` is the
+    meaningful log-odds origin, so the transform is applied on the raw scale.
+    """
+    if not np.isfinite(exponent) or exponent <= 0:
+        raise ValueError(f'exponent must be a positive finite number, got {exponent!r}')
+    values = np.asarray(values, dtype=float)
+    transformed = _signed_power(values, exponent)
+    threshold = otsu_threshold(transformed)
+    if threshold is None:
+        return None
+    inverse = _signed_power(np.asarray(threshold), 1.0 / exponent)
+    return float(inverse)
+
+
 def gmm_threshold(values):
     """Posterior-0.5 crossing of a two-component Gaussian mixture."""
     from sklearn.mixture import GaussianMixture

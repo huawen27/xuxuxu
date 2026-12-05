@@ -2,7 +2,8 @@ import unittest
 
 import numpy as np
 
-from semeval_task3.decisions import gmm_threshold, otsu_threshold, quantile_threshold
+from semeval_task3.decisions import (gmm_threshold, otsu_threshold, quantile_threshold,
+                                     transformed_otsu_threshold)
 from semeval_task3.evaluation import ReferenceScorer
 from semeval_task3.experiments import apply_decision, choose_policy
 
@@ -20,6 +21,24 @@ class DecisionTests(unittest.TestCase):
     def test_otsu_threshold_separates_bimodal_scores(self):
         values = np.r_[np.linspace(0, 0.9, 50), np.linspace(10, 10.9, 50)]
         self.assertAlmostEqual(otsu_threshold(values), (0.9 + 10) / 2)
+
+    def test_transformed_otsu_matches_thresholding_in_transformed_space(self):
+        values = np.r_[np.linspace(-30, -1, 60), np.linspace(0.5, 3, 40)]
+        threshold = transformed_otsu_threshold(values, exponent=0.6)
+        self.assertIsNotNone(threshold)
+        direct = np.sign(values) * np.abs(values) ** 0.6
+        expected = np.sort(direct)
+        split = otsu_threshold(direct)
+        self.assertTrue((expected[expected < split].max() < split))
+        self.assertEqual(list(values >= threshold), list(direct >= split))
+
+    def test_transformed_otsu_undefined_for_constant(self):
+        self.assertIsNone(transformed_otsu_threshold([2.0, 2.0, 2.0]))
+
+    def test_transformed_otsu_rejects_invalid_exponents(self):
+        for exponent in (0, -0.6, float('nan'), float('inf')):
+            with self.assertRaises(ValueError):
+                transformed_otsu_threshold([-2.0, 0.5, 1.0, 3.0], exponent=exponent)
 
     def test_gmm_threshold_separates_bimodal_scores(self):
         values = np.r_[np.linspace(0, 0.9, 50), np.linspace(10, 10.9, 50)]

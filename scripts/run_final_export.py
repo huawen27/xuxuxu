@@ -20,7 +20,8 @@ import numpy as np
 from semeval_task3.artifacts import export_submission
 from semeval_task3.pipeline import predict_final, refit, run_experiment, smoke
 from semeval_task3.runtime import load_json
-from semeval_task3.s2_ensemble import combine_labels, instruct_scores, otsu_labels, synthetic_scores, top_quantile_labels
+from semeval_task3.s2_ensemble import (combine_labels, gguf_scores, instruct_scores, otsu_labels,
+                                       synthetic_scores, top_quantile_labels)
 from semeval_task3.training import CrossEncoder
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,10 +63,16 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--s2-model', type=Path, default=ROOT / 'models' / 'synthetic_pair_large')
     parser.add_argument('--quantile', type=float, default=0.3)
-    parser.add_argument('--s2-mode', choices=['synthetic', 'ensemble', 'instruct'], default='synthetic')
+    parser.add_argument('--s2-mode', choices=['synthetic', 'ensemble', 'instruct', 'gguf'],
+                        default='synthetic')
     parser.add_argument('--prompt-style', choices=['direct', 'minimal'], default='minimal')
     parser.add_argument('--threshold-rule', choices=['quantile', 'otsu'], default='quantile')
+    parser.add_argument('--otsu-exponent', type=float, default=None,
+                        help='Otsu on sign-preserving power scores (e.g. 0.6)')
     parser.add_argument('--instruct-model', default='Qwen/Qwen2.5-7B-Instruct')
+    parser.add_argument('--gguf-model', type=Path,
+                        help='GGUF file for --s2-mode gguf (llama.cpp)')
+    parser.add_argument('--n-gpu-layers', type=int, default=-1)
     parser.add_argument('--weight-instruct', type=float, default=0.7)
     parser.add_argument('--objective', default=None,
                         choices=['bcubed_f1', 'spearman_1b', 'combined'])
@@ -74,6 +81,10 @@ def main():
     parser.add_argument('--validate', action='store_true')
     parser.add_argument('--gold', type=Path)
     args = parser.parse_args()
+    if args.otsu_exponent is not None and args.threshold_rule != 'otsu':
+        parser.error('--otsu-exponent requires --threshold-rule otsu')
+    if args.otsu_exponent is not None and args.s2_mode not in ('gguf', 'instruct'):
+        parser.error('--otsu-exponent requires --s2-mode gguf or instruct')
 
     project = ROOT
     config = json.loads((project / 'configs' / 'sv.yaml').read_text(encoding='utf-8'))
@@ -94,12 +105,15 @@ def main():
 
     definitions = {row['word']: row['definition']
                    for row in read_jsonl(Path(args.input) / 'definitions.jsonl')}
-    if args.s2_mode == 'instruct':
+    if args.s2_mode == 'gguf':
+        if args.gguf_model is None:
+            parser.error('--s2-mode gguf requires --gguf-model')
+        scores = gguf_scores(args.gguf_model, incoming.rows, definitions,
+                             prompt_style=args.prompt_style,
+                             n_gpu_layers=args.n_gpu_layers)
+    elif args.s2_mode == 'instruct':
         scores = instruct_scores(args.instruct_model, incoming.rows, definitions,
                                  prompt_style=args.prompt_style)
-        pred2 = (otsu_labels(incoming.rows, scores)
-                 if args.threshold_rule == 'otsu'
-                 else top_quantile_labels(incoming.rows, scores, args.quantile))
     elif args.s2_mode == 'ensemble':
         instruct = instruct_scores(args.instruct_model, incoming.rows, definitions)
         synthetic = synthetic_scores(Path(args.s2_model), incoming.rows, definitions)
@@ -108,12 +122,21 @@ def main():
     else:
         synthetic = synthetic_scores(Path(args.s2_model), incoming.rows, definitions)
         pred2 = top_quantile_labels(incoming.rows, synthetic, args.quantile)
+    if args.s2_mode in ('gguf', 'instruct'):
+        pred2 = (otsu_labels(incoming.rows, scores, args.otsu_exponent)
+                 if args.threshold_rule == 'otsu'
+                 else top_quantile_labels(incoming.rows, scores, args.quantile))
     archive = export_submission(incoming.rows, pred1, pred2, args.output, args.language)
     print(archive)
+    effective_rule = args.threshold_rule if args.s2_mode in ('gguf', 'instruct') else 'quantile'
     summary = dict(s1_experiment=args.s1_experiment, s1_run=str(oof), s1_final=str(final),
                    s2_mode=args.s2_mode, s2_model=str(args.s2_model),
                    s2_instruct_model=args.instruct_model if args.s2_mode in ('ensemble', 'instruct') else None,
-                   s2_prompt_style=args.prompt_style, s2_threshold_rule=args.threshold_rule,
+                   s2_gguf_model=str(args.gguf_model) if args.s2_mode == 'gguf' else None,
+                   s2_n_gpu_layers=args.n_gpu_layers if args.s2_mode == 'gguf' else None,
+                   s2_prompt_style=args.prompt_style if args.s2_mode in ('gguf', 'instruct') else None,
+                   s2_threshold_rule=effective_rule,
+                   s2_otsu_exponent=args.otsu_exponent if effective_rule == 'otsu' else None,
                    s2_weight_instruct=args.weight_instruct if args.s2_mode == 'ensemble' else None,
                    s2_quantile=args.quantile, rows=len(incoming.rows), archive=str(archive))
     (Path(args.output) / 'final_manifest.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')
