@@ -38,6 +38,10 @@ class InductionModeTests(unittest.TestCase):
         forced = {tuple(labels) for labels in cluster(matrix, 0.5, min_clusters=2)}
         self.assertEqual(len(merged), 1)
         self.assertEqual(len(forced), 2)
+        for method in ('complete', 'single'):
+            forced = {tuple(labels) for labels in cluster(matrix, 0.5, method=method,
+                                                          min_clusters=2)}
+            self.assertEqual(len(forced), 2, method)
 
     def test_stability_recovers_three_blocks(self):
         from semeval_task3.induction import _stability_groups
@@ -45,6 +49,15 @@ class InductionModeTests(unittest.TestCase):
         for start in (0, 3, 6):
             matrix[start:start + 3, start:start + 3] = 0.9
         self.assertEqual(len(_stability_groups(matrix)), 3)
+
+    def test_complete_and_single_linkage_recover_blocks(self):
+        from semeval_task3.induction import cluster
+        matrix = np.full((9, 9), 0.05)
+        for start in (0, 3, 6):
+            matrix[start:start + 3, start:start + 3] = 0.9
+        for method in ('complete', 'single'):
+            groups = {tuple(labels) for labels in cluster(matrix, 0.15, method=method)}
+            self.assertEqual(len(groups), 3, method)
 
     def test_kclusters_controls_cluster_count(self):
         from semeval_task3.induction import cluster

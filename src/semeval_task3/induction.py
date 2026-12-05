@@ -127,18 +127,19 @@ def cluster(similarity,threshold,method='average',overlap=None,k=None,min_cluste
                 remaining.remove(i); group.append(i)
                 todo.extend(j for j in remaining if 1-s[i,j] <= threshold)
             groups.append(group)
-    elif method == 'average':
+    elif method in ('average', 'complete', 'single'):
         try:
             from scipy.cluster.hierarchy import linkage,fcluster
             from scipy.spatial.distance import squareform
             if n == 1: groups = [[0]]
             else:
                 distances = np.clip(1-s,0,2); np.fill_diagonal(distances,0)
-                labels = fcluster(linkage(squareform(distances,checks=False),method='average'),threshold,criterion='distance')
+                labels = fcluster(linkage(squareform(distances,checks=False),method=method),threshold,criterion='distance')
                 groups = [[i for i,l in enumerate(labels) if l==v] for v in sorted(set(labels))]
         except ImportError:
             # Small CPU fixtures only; full Colab dependency includes scipy.
-            if n > 40: raise RuntimeError('Install scipy for full average-link clustering')
+            if method != 'average' or n > 40:
+                raise RuntimeError('Install scipy for full linkage clustering')
             groups = [[i] for i in range(n)]
             while len(groups)>1:
                 score,a,b = min((float(np.mean(1-s[np.ix_(x,y)])),a,b) for a,x in enumerate(groups) for b,y in enumerate(groups) if a<b)
@@ -148,8 +149,9 @@ def cluster(similarity,threshold,method='average',overlap=None,k=None,min_cluste
     if min_clusters and n >= int(min_clusters) and len(groups) < int(min_clusters):
         from scipy.cluster.hierarchy import fcluster, linkage
         from scipy.spatial.distance import squareform
+        fallback = method if method in ('average', 'complete', 'single') else 'average'
         distances = np.clip(1 - s, 0, 2); np.fill_diagonal(distances, 0)
-        split = fcluster(linkage(squareform(distances, checks=False), method='average'),
+        split = fcluster(linkage(squareform(distances, checks=False), method=fallback),
                          t=int(min_clusters), criterion='maxclust')
         groups = [[i for i, label in enumerate(split) if label == value]
                   for value in sorted(set(split))]
